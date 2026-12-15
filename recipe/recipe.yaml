@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.44.8"
+  version: "1.45.0"
 
 package:
   name: mypy-boto3-bedrock-runtime
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mypy-boto3-bedrock-runtime/mypy_boto3_bedrock_runtime-${{ version }}.tar.gz
-  sha256: 9096147504c87bff54db7b2508ebee74a48dcee2c97ebbb88e6bb48bff501640
+  sha256: b1f79d763cf99298be6d8be3d953c11ead4c26126a617b2d86df4a7523581a26
 
 build:
   number: 0
